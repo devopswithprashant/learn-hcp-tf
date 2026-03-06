@@ -16,5 +16,6 @@ resource "aws_ssm_document" "install_java" {
 
   tags = {
     Environment = "dev"
+    Capacity    = "hcp-terraform-demo"
   }
 }
