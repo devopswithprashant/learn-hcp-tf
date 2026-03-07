@@ -7,5 +7,5 @@ variable "aws_region" {
 variable "bucket_name" {
   description = "S3 bucket name"
   type        = string
-  default     = "my-test-bucket-7289879015"
+  default     = "myapp-bin-bucket-7289879015"
 }
