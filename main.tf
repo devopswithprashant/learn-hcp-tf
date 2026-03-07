@@ -4,6 +4,7 @@ resource "aws_s3_bucket" "demo_bucket" {
   tags = {
     Name        = "hcp-terraform-demo"
     Environment = "dev"
+    Capacity    = "learning"
   }
 }
 
@@ -16,6 +17,6 @@ resource "aws_ssm_document" "install_java" {
 
   tags = {
     Environment = "dev"
-    Capacity    = "hcp-terraform-demo"
+    Capacity    = "learning"
   }
 }
